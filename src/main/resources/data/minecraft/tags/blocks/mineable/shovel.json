@@ -1,0 +1,20 @@
+{
+  "values": [
+    "chisel:dirt/bricks",
+    "chisel:dirt/netherbricks",
+    "chisel:dirt/bricks3",
+    "chisel:dirt/cobble",
+    "chisel:dirt/reinforcedcobbledirt",
+    "chisel:dirt/reinforceddirt",
+    "chisel:dirt/happy",
+    "chisel:dirt/bricks2",
+    "chisel:dirt/bricks_dirt2",
+    "chisel:dirt/hor",
+    "chisel:dirt/vert",
+    "chisel:dirt/layers",
+    "chisel:dirt/vertical",
+    "chisel:dirt/chunky",
+    "chisel:dirt/horizontal",
+    "chisel:dirt/plate"
+  ]
+}

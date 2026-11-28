@@ -1,0 +1,7 @@
+{
+  "parent": "chisel:block/mossy/mossy_column",
+  "textures": {
+    "end": "chisel:block/cobblestone/pillar-top",
+    "side": "chisel:block/cobblestone/pillar-side"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "chisel:block/bookshelf_base_cherry",
+  "textures": {
+    "overlay": "chisel:block/bookshelf/rainbow"
+  }
+}

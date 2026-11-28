@@ -1,0 +1,15 @@
+{
+  "values": [
+    "chisel:metals_uranium/caution",
+    "chisel:metals_uranium/crate",
+    "chisel:metals_uranium/thermal",
+    "chisel:metals_uranium/machine",
+    "chisel:metals_uranium/badgreggy",
+    "chisel:metals_uranium/bolted",
+    "chisel:metals_uranium/scaffold",
+    {
+      "id": "#forge:storage_blocks/uranium",
+      "required": false
+    }
+  ]
+}

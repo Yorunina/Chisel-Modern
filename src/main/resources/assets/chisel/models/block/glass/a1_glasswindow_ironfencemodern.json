@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "all": "chisel:block/glass/a1_glasswindow_ironfencemodern"
+  }
+}

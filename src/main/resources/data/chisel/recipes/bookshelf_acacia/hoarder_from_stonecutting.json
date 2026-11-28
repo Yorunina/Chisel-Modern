@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "tag": "chisel:carving/bookshelf_acacia"
+  },
+  "result": "chisel:bookshelf_acacia/hoarder"
+}

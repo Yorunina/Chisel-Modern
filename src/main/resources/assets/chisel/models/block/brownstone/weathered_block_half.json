@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "chisel:block/brownstone/weathered_block",
+    "side": "chisel:block/brownstone/weathered_block_half-side",
+    "top": "chisel:block/brownstone/block"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "values": [
+    "chisel:concrete_black/cracked",
+    "chisel:concrete_black/solid_bricks",
+    "chisel:concrete_black/small_bricks",
+    "chisel:concrete_black/soft_bricks",
+    "chisel:concrete_black/cracked_bricks",
+    "chisel:concrete_black/triple_bricks",
+    "chisel:concrete_black/encased_bricks",
+    "chisel:concrete_black/chaotic_bricks",
+    "chisel:concrete_black/array",
+    "chisel:concrete_black/tiles_medium",
+    "chisel:concrete_black/tiles_large",
+    "chisel:concrete_black/tiles_small",
+    "chisel:concrete_black/chaotic_medium",
+    "chisel:concrete_black/chaotic_small",
+    "chisel:concrete_black/braid",
+    "chisel:concrete_black/dent",
+    "chisel:concrete_black/french_1",
+    "chisel:concrete_black/french_2",
+    "chisel:concrete_black/jellybean",
+    "chisel:concrete_black/layers",
+    "chisel:concrete_black/mosaic",
+    "chisel:concrete_black/ornate",
+    "chisel:concrete_black/panel",
+    "chisel:concrete_black/road",
+    "chisel:concrete_black/slanted",
+    "chisel:concrete_black/zag",
+    "chisel:concrete_black/circular",
+    "chisel:concrete_black/circularct",
+    "chisel:concrete_black/weaver",
+    "chisel:concrete_black/pillar",
+    "chisel:concrete_black/twisted",
+    "chisel:concrete_black/prism",
+    "chisel:concrete_black/cuts",
+    {
+      "id": "minecraft:black_concrete",
+      "required": false
+    }
+  ]
+}

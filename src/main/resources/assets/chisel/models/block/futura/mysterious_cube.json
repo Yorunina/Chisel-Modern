@@ -1,0 +1,10 @@
+{
+  "parent": "chisel:block/futura/mysterious_cube_base",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "bottom": "chisel:block/futura/mysterious_cube_bottom",
+    "core": "chisel:block/futura/mysterious_cube_core",
+    "side": "chisel:block/futura/mysterious_cube_side",
+    "top": "chisel:block/futura/mysterious_cube_top"
+  }
+}

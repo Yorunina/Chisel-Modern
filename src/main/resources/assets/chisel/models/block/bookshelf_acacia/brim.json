@@ -1,0 +1,6 @@
+{
+  "parent": "chisel:block/bookshelf_base_acacia",
+  "textures": {
+    "overlay": "chisel:block/bookshelf/brim"
+  }
+}

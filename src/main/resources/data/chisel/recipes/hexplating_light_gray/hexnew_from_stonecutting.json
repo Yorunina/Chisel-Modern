@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "tag": "chisel:carving/hexplating_light_gray"
+  },
+  "result": "chisel:hexplating_light_gray/hexnew"
+}

@@ -1,0 +1,33 @@
+{
+  "values": [
+    "chisel:technical/scaffold",
+    "chisel:technical/cautiontape",
+    "chisel:technical/industrialrelic",
+    "chisel:technical/pipeslarge",
+    "chisel:technical/fanfast",
+    "chisel:technical/pipessmall",
+    "chisel:technical/fanstill",
+    "chisel:technical/vent",
+    "chisel:technical/ventglowing",
+    "chisel:technical/insulationv2",
+    "chisel:technical/spinningstuffanim",
+    "chisel:technical/cables",
+    "chisel:technical/rustyboltedplates",
+    "chisel:technical/grate",
+    "chisel:technical/malfunctionfan",
+    "chisel:technical/graterusty",
+    "chisel:technical/massivefan",
+    "chisel:technical/massivehexplating",
+    "chisel:technical/weatheredgreenpanels",
+    "chisel:technical/weatheredorangepanels",
+    "chisel:technical/sturdy",
+    "chisel:technical/megacell",
+    "chisel:technical/exhaustplating",
+    "chisel:technical/makeshiftpanels",
+    "chisel:technical/engineering",
+    "chisel:technical/scaffoldlarge",
+    "chisel:technical/piping",
+    "chisel:technical/oldetimeyserveranim",
+    "chisel:technical/tapedrive"
+  ]
+}

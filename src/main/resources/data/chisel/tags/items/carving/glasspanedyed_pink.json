@@ -1,0 +1,14 @@
+{
+  "values": [
+    "chisel:glasspanedyed_pink/bubble",
+    "chisel:glasspanedyed_pink/panel",
+    "chisel:glasspanedyed_pink/panel_fancy",
+    "chisel:glasspanedyed_pink/quad",
+    "chisel:glasspanedyed_pink/quad_fancy",
+    "chisel:glasspanedyed_pink/transparent",
+    {
+      "id": "minecraft:pink_stained_glass_pane",
+      "required": false
+    }
+  ]
+}

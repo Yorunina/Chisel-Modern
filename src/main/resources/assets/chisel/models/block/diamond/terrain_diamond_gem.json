@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "chisel:block/diamond/terrain_diamond_gem-top",
+    "side": "chisel:block/diamond/terrain_diamond_gem-side"
+  }
+}

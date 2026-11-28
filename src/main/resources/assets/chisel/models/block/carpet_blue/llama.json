@@ -1,0 +1,7 @@
+{
+  "parent": "chisel:block/carpet_ctm",
+  "textures": {
+    "all": "chisel:block/wool/blue/llama",
+    "all_ctm": "chisel:block/wool/blue/llama-ctm"
+  }
+}

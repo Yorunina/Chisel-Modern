@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "tag": "chisel:carving/stone_bricks"
+  },
+  "result": "chisel:stone_bricks/dent"
+}

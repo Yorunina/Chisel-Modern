@@ -1,0 +1,10 @@
+{
+  "values": [
+    "chisel:carpet_pink/legacy",
+    "chisel:carpet_pink/llama",
+    {
+      "id": "minecraft:pink_carpet",
+      "required": false
+    }
+  ]
+}

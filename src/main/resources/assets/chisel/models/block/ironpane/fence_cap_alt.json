@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/iron_bars_cap_alt",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "bars": "chisel:block/ironpane/fence",
+    "edge": "chisel:block/ironpane/fence",
+    "particle": "chisel:block/ironpane/fence"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "tag": "chisel:carving/hexplating_blue"
+  },
+  "result": "chisel:hexplating_blue/hexbase"
+}

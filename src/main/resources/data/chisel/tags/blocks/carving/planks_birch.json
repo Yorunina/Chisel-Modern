@@ -1,0 +1,23 @@
+{
+  "values": [
+    "chisel:planks_birch/large_planks",
+    "chisel:planks_birch/crude_horizontal_planks",
+    "chisel:planks_birch/vertical_planks",
+    "chisel:planks_birch/crude_vertical_planks",
+    "chisel:planks_birch/encased_planks",
+    "chisel:planks_birch/encased_large_planks",
+    "chisel:planks_birch/braced_planks",
+    "chisel:planks_birch/shipping_crate",
+    "chisel:planks_birch/paneling",
+    "chisel:planks_birch/crude_paneling",
+    "chisel:planks_birch/stacked",
+    "chisel:planks_birch/smooth",
+    "chisel:planks_birch/encased_smooth",
+    "chisel:planks_birch/braid",
+    "chisel:planks_birch/log_cabin",
+    {
+      "id": "minecraft:birch_planks",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "chisel:block/redstone/twisted-top",
+    "side": "chisel:block/redstone/twisted-side"
+  }
+}

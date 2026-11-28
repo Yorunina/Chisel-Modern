@@ -1,0 +1,6 @@
+{
+  "parent": "chisel:block/bookshelf_base_bamboo",
+  "textures": {
+    "overlay": "chisel:block/bookshelf/abandoned"
+  }
+}

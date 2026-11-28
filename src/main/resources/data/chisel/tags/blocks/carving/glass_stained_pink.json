@@ -1,0 +1,14 @@
+{
+  "values": [
+    "chisel:glass_stained_pink/panel",
+    "chisel:glass_stained_pink/framed",
+    "chisel:glass_stained_pink/streaks",
+    "chisel:glass_stained_pink/rough",
+    "chisel:glass_stained_pink/brick",
+    "chisel:glass_stained_pink/clear",
+    {
+      "id": "minecraft:pink_stained_glass",
+      "required": false
+    }
+  ]
+}

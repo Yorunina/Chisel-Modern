@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "D": {
+      "tag": "forge:dyes/purple"
+    },
+    "N": {
+      "tag": "forge:nuggets/iron"
+    },
+    "S": {
+      "tag": "forge:stone"
+    }
+  },
+  "pattern": [
+    "SSS",
+    "SDS",
+    "NNN"
+  ],
+  "result": {
+    "count": 8,
+    "item": "chisel:hexplating_purple/hexbase"
+  },
+  "show_notification": true
+}

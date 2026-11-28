@@ -1,0 +1,6 @@
+{
+  "type": "chisel:configurable_ore",
+  "biomes": "#minecraft:is_overworld",
+  "feature": "chisel:ore_diabase",
+  "ore_type": "diabase"
+}

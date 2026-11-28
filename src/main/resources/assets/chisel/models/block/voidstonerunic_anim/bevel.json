@@ -1,0 +1,8 @@
+{
+  "parent": "chisel:block/cube_2_layer_topshaded",
+  "textures": {
+    "bot": "chisel:block/voidstonerunic_anim/background",
+    "particle": "chisel:block/voidstonerunic_anim/bevel",
+    "top": "chisel:block/voidstonerunic_anim/bevel"
+  }
+}

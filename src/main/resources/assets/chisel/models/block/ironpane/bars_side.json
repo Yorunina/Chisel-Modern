@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/iron_bars_side",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "bars": "chisel:block/ironpane/bars",
+    "edge": "chisel:block/ironpane/bars",
+    "particle": "chisel:block/ironpane/bars"
+  }
+}

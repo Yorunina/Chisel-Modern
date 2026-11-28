@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "tag": "chisel:carving/glasspanedyed_magenta"
+  },
+  "result": "chisel:glasspanedyed_magenta/quad_fancy"
+}

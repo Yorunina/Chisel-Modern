@@ -1,0 +1,8 @@
+{
+  "parent": "chisel:block/cube_2_layer_topshaded",
+  "textures": {
+    "bot": "chisel:block/futura/screen_discoherent",
+    "particle": "chisel:block/futura/screen_cyan",
+    "top": "chisel:block/futura/screen_cyan"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "chisel:block/brownstone/weathered_block",
+    "side": "chisel:block/brownstone/weathered_doubleslab-side"
+  }
+}

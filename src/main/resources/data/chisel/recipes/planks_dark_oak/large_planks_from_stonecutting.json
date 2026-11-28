@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "tag": "chisel:carving/planks_dark_oak"
+  },
+  "result": "chisel:planks_dark_oak/large_planks"
+}

@@ -1,0 +1,14 @@
+{
+  "values": [
+    "chisel:glasspanedyed_brown/bubble",
+    "chisel:glasspanedyed_brown/panel",
+    "chisel:glasspanedyed_brown/panel_fancy",
+    "chisel:glasspanedyed_brown/quad",
+    "chisel:glasspanedyed_brown/quad_fancy",
+    "chisel:glasspanedyed_brown/transparent",
+    {
+      "id": "minecraft:brown_stained_glass_pane",
+      "required": false
+    }
+  ]
+}

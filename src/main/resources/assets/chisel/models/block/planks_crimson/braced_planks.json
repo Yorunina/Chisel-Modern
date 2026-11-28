@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "chisel:block/planks/crimson/log_bordered",
+    "side": "chisel:block/planks/crimson/log_bordered"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/iron_bars_cap_alt",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "bars": "chisel:block/ironpane/thickgrid",
+    "edge": "chisel:block/ironpane/thickgrid",
+    "particle": "chisel:block/ironpane/thickgrid"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "chisel:block/gold/large_ingot-bottom",
+    "side": "chisel:block/gold/large_ingot-side",
+    "top": "chisel:block/gold/large_ingot-top"
+  }
+}

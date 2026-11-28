@@ -1,0 +1,15 @@
+{
+  "values": [
+    "chisel:metals_invar/caution",
+    "chisel:metals_invar/crate",
+    "chisel:metals_invar/thermal",
+    "chisel:metals_invar/machine",
+    "chisel:metals_invar/badgreggy",
+    "chisel:metals_invar/bolted",
+    "chisel:metals_invar/scaffold",
+    {
+      "id": "#forge:storage_blocks/invar",
+      "required": false
+    }
+  ]
+}

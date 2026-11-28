@@ -1,0 +1,10 @@
+{
+  "values": [
+    "chisel:wool_green/legacy",
+    "chisel:wool_green/llama",
+    {
+      "id": "minecraft:green_wool",
+      "required": false
+    }
+  ]
+}

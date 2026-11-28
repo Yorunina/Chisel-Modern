@@ -1,0 +1,41 @@
+{
+  "values": [
+    "chisel:concrete_pink/cracked",
+    "chisel:concrete_pink/solid_bricks",
+    "chisel:concrete_pink/small_bricks",
+    "chisel:concrete_pink/soft_bricks",
+    "chisel:concrete_pink/cracked_bricks",
+    "chisel:concrete_pink/triple_bricks",
+    "chisel:concrete_pink/encased_bricks",
+    "chisel:concrete_pink/chaotic_bricks",
+    "chisel:concrete_pink/array",
+    "chisel:concrete_pink/tiles_medium",
+    "chisel:concrete_pink/tiles_large",
+    "chisel:concrete_pink/tiles_small",
+    "chisel:concrete_pink/chaotic_medium",
+    "chisel:concrete_pink/chaotic_small",
+    "chisel:concrete_pink/braid",
+    "chisel:concrete_pink/dent",
+    "chisel:concrete_pink/french_1",
+    "chisel:concrete_pink/french_2",
+    "chisel:concrete_pink/jellybean",
+    "chisel:concrete_pink/layers",
+    "chisel:concrete_pink/mosaic",
+    "chisel:concrete_pink/ornate",
+    "chisel:concrete_pink/panel",
+    "chisel:concrete_pink/road",
+    "chisel:concrete_pink/slanted",
+    "chisel:concrete_pink/zag",
+    "chisel:concrete_pink/circular",
+    "chisel:concrete_pink/circularct",
+    "chisel:concrete_pink/weaver",
+    "chisel:concrete_pink/pillar",
+    "chisel:concrete_pink/twisted",
+    "chisel:concrete_pink/prism",
+    "chisel:concrete_pink/cuts",
+    {
+      "id": "minecraft:pink_concrete",
+      "required": false
+    }
+  ]
+}

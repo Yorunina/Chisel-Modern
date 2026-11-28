@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "chisel:block/dirt/hor-top",
+    "side": "chisel:block/dirt/hor-ctmh"
+  }
+}

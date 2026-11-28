@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "tag": "chisel:carving/concrete_blue"
+  },
+  "result": "chisel:concrete_blue/pillar"
+}

@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "tag": "chisel:carving/metals_aluminum"
+  },
+  "result": "chisel:metals_aluminum/bolted"
+}

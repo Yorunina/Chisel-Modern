@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "tag": "chisel:carving/bookshelf_dark_oak"
+  },
+  "result": "chisel:bookshelf_dark_oak/necromancer"
+}

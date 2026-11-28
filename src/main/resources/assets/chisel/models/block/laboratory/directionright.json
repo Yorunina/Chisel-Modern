@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "chisel:block/laboratory/directionright-top",
+    "side": "chisel:block/laboratory/directionright-side"
+  }
+}

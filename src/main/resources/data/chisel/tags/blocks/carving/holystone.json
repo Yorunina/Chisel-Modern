@@ -1,0 +1,18 @@
+{
+  "values": [
+    "chisel:holystone/raw",
+    "chisel:holystone/smooth",
+    "chisel:holystone/love",
+    "chisel:holystone/chiseled",
+    "chisel:holystone/blocks",
+    "chisel:holystone/blocks_rough",
+    "chisel:holystone/brick",
+    "chisel:holystone/large_bricks",
+    "chisel:holystone/platform",
+    "chisel:holystone/platform_tiles",
+    "chisel:holystone/construction",
+    "chisel:holystone/fancy_tiles",
+    "chisel:holystone/plate",
+    "chisel:holystone/plate_rough"
+  ]
+}

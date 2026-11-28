@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "S": {
+      "tag": "forge:rods/wooden"
+    },
+    "V": {
+      "item": "minecraft:vine"
+    }
+  },
+  "pattern": [
+    "VSV",
+    "SVS",
+    "VSV"
+  ],
+  "result": {
+    "item": "chisel:ball_o_moss"
+  },
+  "show_notification": true
+}

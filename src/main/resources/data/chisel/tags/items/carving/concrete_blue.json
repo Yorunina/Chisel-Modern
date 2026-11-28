@@ -1,0 +1,41 @@
+{
+  "values": [
+    "chisel:concrete_blue/cracked",
+    "chisel:concrete_blue/solid_bricks",
+    "chisel:concrete_blue/small_bricks",
+    "chisel:concrete_blue/soft_bricks",
+    "chisel:concrete_blue/cracked_bricks",
+    "chisel:concrete_blue/triple_bricks",
+    "chisel:concrete_blue/encased_bricks",
+    "chisel:concrete_blue/chaotic_bricks",
+    "chisel:concrete_blue/array",
+    "chisel:concrete_blue/tiles_medium",
+    "chisel:concrete_blue/tiles_large",
+    "chisel:concrete_blue/tiles_small",
+    "chisel:concrete_blue/chaotic_medium",
+    "chisel:concrete_blue/chaotic_small",
+    "chisel:concrete_blue/braid",
+    "chisel:concrete_blue/dent",
+    "chisel:concrete_blue/french_1",
+    "chisel:concrete_blue/french_2",
+    "chisel:concrete_blue/jellybean",
+    "chisel:concrete_blue/layers",
+    "chisel:concrete_blue/mosaic",
+    "chisel:concrete_blue/ornate",
+    "chisel:concrete_blue/panel",
+    "chisel:concrete_blue/road",
+    "chisel:concrete_blue/slanted",
+    "chisel:concrete_blue/zag",
+    "chisel:concrete_blue/circular",
+    "chisel:concrete_blue/circularct",
+    "chisel:concrete_blue/weaver",
+    "chisel:concrete_blue/pillar",
+    "chisel:concrete_blue/twisted",
+    "chisel:concrete_blue/prism",
+    "chisel:concrete_blue/cuts",
+    {
+      "id": "minecraft:blue_concrete",
+      "required": false
+    }
+  ]
+}

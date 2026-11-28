@@ -1,0 +1,7 @@
+{
+  "parent": "chisel:block/cube_ctm",
+  "textures": {
+    "all": "chisel:block/wool/lime/legacy",
+    "connected_tex": "chisel:block/wool/lime/legacy-ctm"
+  }
+}

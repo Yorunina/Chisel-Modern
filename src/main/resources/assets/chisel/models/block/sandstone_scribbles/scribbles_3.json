@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "chisel:block/sandstone_scribbles/scribbles_0-top",
+    "side": "chisel:block/sandstone_scribbles/scribbles_3-side"
+  }
+}

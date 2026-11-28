@@ -1,0 +1,14 @@
+{
+  "values": [
+    "chisel:glass_stained_yellow/panel",
+    "chisel:glass_stained_yellow/framed",
+    "chisel:glass_stained_yellow/streaks",
+    "chisel:glass_stained_yellow/rough",
+    "chisel:glass_stained_yellow/brick",
+    "chisel:glass_stained_yellow/clear",
+    {
+      "id": "minecraft:yellow_stained_glass",
+      "required": false
+    }
+  ]
+}

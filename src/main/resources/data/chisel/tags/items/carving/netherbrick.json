@@ -1,0 +1,28 @@
+{
+  "values": [
+    "chisel:netherbrick/a1_netherbrick_brinstar",
+    "chisel:netherbrick/a1_netherbrick_classicspatter",
+    "chisel:netherbrick/a1_netherbrick_guts",
+    "chisel:netherbrick/a1_netherbrick_gutsdark",
+    "chisel:netherbrick/a1_netherbrick_gutssmall",
+    "chisel:netherbrick/a1_netherbrick_lavabrinstar",
+    "chisel:netherbrick/a1_netherbrick_lavabrown",
+    "chisel:netherbrick/a1_netherbrick_lavaobsidian",
+    "chisel:netherbrick/a1_netherbrick_lavastonedark",
+    "chisel:netherbrick/a1_netherbrick_meat",
+    "chisel:netherbrick/a1_netherbrick_meatred",
+    "chisel:netherbrick/a1_netherbrick_meatredsmall",
+    "chisel:netherbrick/a1_netherbrick_meatsmall",
+    "chisel:netherbrick/a1_netherbrick_red",
+    "chisel:netherbrick/a1_netherbrick_redsmall",
+    "chisel:netherbrick/netherfancybricks",
+    {
+      "id": "minecraft:nether_bricks",
+      "required": false
+    },
+    {
+      "id": "minecraft:chiseled_nether_bricks",
+      "required": false
+    }
+  ]
+}

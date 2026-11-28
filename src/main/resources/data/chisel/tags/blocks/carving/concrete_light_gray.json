@@ -1,0 +1,41 @@
+{
+  "values": [
+    "chisel:concrete_light_gray/cracked",
+    "chisel:concrete_light_gray/solid_bricks",
+    "chisel:concrete_light_gray/small_bricks",
+    "chisel:concrete_light_gray/soft_bricks",
+    "chisel:concrete_light_gray/cracked_bricks",
+    "chisel:concrete_light_gray/triple_bricks",
+    "chisel:concrete_light_gray/encased_bricks",
+    "chisel:concrete_light_gray/chaotic_bricks",
+    "chisel:concrete_light_gray/array",
+    "chisel:concrete_light_gray/tiles_medium",
+    "chisel:concrete_light_gray/tiles_large",
+    "chisel:concrete_light_gray/tiles_small",
+    "chisel:concrete_light_gray/chaotic_medium",
+    "chisel:concrete_light_gray/chaotic_small",
+    "chisel:concrete_light_gray/braid",
+    "chisel:concrete_light_gray/dent",
+    "chisel:concrete_light_gray/french_1",
+    "chisel:concrete_light_gray/french_2",
+    "chisel:concrete_light_gray/jellybean",
+    "chisel:concrete_light_gray/layers",
+    "chisel:concrete_light_gray/mosaic",
+    "chisel:concrete_light_gray/ornate",
+    "chisel:concrete_light_gray/panel",
+    "chisel:concrete_light_gray/road",
+    "chisel:concrete_light_gray/slanted",
+    "chisel:concrete_light_gray/zag",
+    "chisel:concrete_light_gray/circular",
+    "chisel:concrete_light_gray/circularct",
+    "chisel:concrete_light_gray/weaver",
+    "chisel:concrete_light_gray/pillar",
+    "chisel:concrete_light_gray/twisted",
+    "chisel:concrete_light_gray/prism",
+    "chisel:concrete_light_gray/cuts",
+    {
+      "id": "minecraft:light_gray_concrete",
+      "required": false
+    }
+  ]
+}

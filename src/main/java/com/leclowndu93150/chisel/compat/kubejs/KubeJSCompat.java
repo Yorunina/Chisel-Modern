@@ -22,7 +22,7 @@ public class KubeJSCompat {
     private static final boolean KUBEJS_LOADED = ModList.get().isLoaded("kubejs");
     private static KubeJSHandler handler;
 
-    private static KubeJSHandler getHandler() {
+    public static KubeJSHandler getHandler() {
         if (handler == null && KUBEJS_LOADED) {
             handler = new KubeJSHandler();
         }

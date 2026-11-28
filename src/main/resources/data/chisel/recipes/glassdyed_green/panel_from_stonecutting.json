@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "tag": "chisel:carving/glassdyed_green"
+  },
+  "result": "chisel:glassdyed_green/panel"
+}

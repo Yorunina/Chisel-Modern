@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "D": {
+      "tag": "forge:dyes/orange"
+    },
+    "G": {
+      "item": "minecraft:orange_stained_glass"
+    }
+  },
+  "pattern": [
+    "GGG",
+    "GDG",
+    "GGG"
+  ],
+  "result": {
+    "count": 8,
+    "item": "chisel:glassdyed_orange/bubble"
+  },
+  "show_notification": true
+}

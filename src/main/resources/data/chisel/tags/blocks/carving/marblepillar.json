@@ -1,0 +1,20 @@
+{
+  "values": [
+    "chisel:marblepillar/pillar",
+    "chisel:marblepillar/default",
+    "chisel:marblepillar/simple",
+    "chisel:marblepillar/convex",
+    "chisel:marblepillar/rough",
+    "chisel:marblepillar/greekdecor",
+    "chisel:marblepillar/greekgreek",
+    "chisel:marblepillar/greekplain",
+    "chisel:marblepillar/plaindecor",
+    "chisel:marblepillar/plaingreek",
+    "chisel:marblepillar/plainplain",
+    "chisel:marblepillar/widedecor",
+    "chisel:marblepillar/widegreek",
+    "chisel:marblepillar/wideplain",
+    "chisel:marblepillar/carved",
+    "chisel:marblepillar/ornamental"
+  ]
+}

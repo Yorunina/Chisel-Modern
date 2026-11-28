@@ -1,0 +1,10 @@
+{
+  "values": [
+    "chisel:carpet_blue/legacy",
+    "chisel:carpet_blue/llama",
+    {
+      "id": "minecraft:blue_carpet",
+      "required": false
+    }
+  ]
+}

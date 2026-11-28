@@ -1,0 +1,10 @@
+{
+  "values": [
+    "chisel:carpet_magenta/legacy",
+    "chisel:carpet_magenta/llama",
+    {
+      "id": "minecraft:magenta_carpet",
+      "required": false
+    }
+  ]
+}

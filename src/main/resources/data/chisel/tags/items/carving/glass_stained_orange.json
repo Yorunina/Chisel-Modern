@@ -1,0 +1,14 @@
+{
+  "values": [
+    "chisel:glass_stained_orange/panel",
+    "chisel:glass_stained_orange/framed",
+    "chisel:glass_stained_orange/streaks",
+    "chisel:glass_stained_orange/rough",
+    "chisel:glass_stained_orange/brick",
+    "chisel:glass_stained_orange/clear",
+    {
+      "id": "minecraft:orange_stained_glass",
+      "required": false
+    }
+  ]
+}

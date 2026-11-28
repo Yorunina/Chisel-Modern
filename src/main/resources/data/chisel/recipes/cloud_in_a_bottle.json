@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "G": {
+      "tag": "forge:glass"
+    },
+    "Q": {
+      "item": "minecraft:quartz"
+    }
+  },
+  "pattern": [
+    " G ",
+    "GQG",
+    " G "
+  ],
+  "result": {
+    "item": "chisel:cloud_in_a_bottle"
+  },
+  "show_notification": true
+}

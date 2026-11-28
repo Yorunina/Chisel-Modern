@@ -1,0 +1,6 @@
+{
+  "parent": "chisel:block/bookshelf_base_dark_oak",
+  "textures": {
+    "overlay": "chisel:block/bookshelf/cans"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/iron_bars_side_alt",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "bars": "chisel:block/ironpane/classicnew",
+    "edge": "chisel:block/ironpane/classicnew",
+    "particle": "chisel:block/ironpane/classicnew"
+  }
+}

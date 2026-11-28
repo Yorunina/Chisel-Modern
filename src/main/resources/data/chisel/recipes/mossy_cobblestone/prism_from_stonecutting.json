@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "tag": "chisel:carving/mossy_cobblestone"
+  },
+  "result": "chisel:mossy_cobblestone/prism"
+}

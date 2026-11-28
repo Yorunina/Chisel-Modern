@@ -1,0 +1,14 @@
+{
+  "values": [
+    "chisel:glass_stained_blue/panel",
+    "chisel:glass_stained_blue/framed",
+    "chisel:glass_stained_blue/streaks",
+    "chisel:glass_stained_blue/rough",
+    "chisel:glass_stained_blue/brick",
+    "chisel:glass_stained_blue/clear",
+    {
+      "id": "minecraft:blue_stained_glass",
+      "required": false
+    }
+  ]
+}

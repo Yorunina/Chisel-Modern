@@ -1,0 +1,15 @@
+{
+  "values": [
+    "chisel:metals_aluminum/caution",
+    "chisel:metals_aluminum/crate",
+    "chisel:metals_aluminum/thermal",
+    "chisel:metals_aluminum/machine",
+    "chisel:metals_aluminum/badgreggy",
+    "chisel:metals_aluminum/bolted",
+    "chisel:metals_aluminum/scaffold",
+    {
+      "id": "#forge:storage_blocks/aluminum",
+      "required": false
+    }
+  ]
+}

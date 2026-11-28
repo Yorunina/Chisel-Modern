@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "chisel:block/fantasy2/gold_decor_4_top",
+    "side": "chisel:block/fantasy2/gold_decor_4_side"
+  }
+}

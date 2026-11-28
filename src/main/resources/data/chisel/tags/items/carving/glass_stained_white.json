@@ -1,0 +1,14 @@
+{
+  "values": [
+    "chisel:glass_stained_white/panel",
+    "chisel:glass_stained_white/framed",
+    "chisel:glass_stained_white/streaks",
+    "chisel:glass_stained_white/rough",
+    "chisel:glass_stained_white/brick",
+    "chisel:glass_stained_white/clear",
+    {
+      "id": "minecraft:white_stained_glass",
+      "required": false
+    }
+  ]
+}

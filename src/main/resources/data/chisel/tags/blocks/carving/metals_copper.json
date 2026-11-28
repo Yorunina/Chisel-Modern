@@ -1,0 +1,15 @@
+{
+  "values": [
+    "chisel:metals_copper/caution",
+    "chisel:metals_copper/crate",
+    "chisel:metals_copper/thermal",
+    "chisel:metals_copper/machine",
+    "chisel:metals_copper/badgreggy",
+    "chisel:metals_copper/bolted",
+    "chisel:metals_copper/scaffold",
+    {
+      "id": "#forge:storage_blocks/copper",
+      "required": false
+    }
+  ]
+}

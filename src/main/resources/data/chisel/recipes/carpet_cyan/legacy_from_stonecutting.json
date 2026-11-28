@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "tag": "chisel:carving/carpet_cyan"
+  },
+  "result": "chisel:carpet_cyan/legacy"
+}

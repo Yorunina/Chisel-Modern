@@ -1,0 +1,20 @@
+{
+  "values": [
+    "chisel:fantasy/brick",
+    "chisel:fantasy/brick_faded",
+    "chisel:fantasy/brick_wear",
+    "chisel:fantasy/bricks",
+    "chisel:fantasy/decor",
+    "chisel:fantasy/decor_block",
+    "chisel:fantasy/pillar",
+    "chisel:fantasy/pillar_decorated",
+    "chisel:fantasy/gold_decor_1",
+    "chisel:fantasy/gold_decor_2",
+    "chisel:fantasy/gold_decor_3",
+    "chisel:fantasy/gold_decor_4",
+    "chisel:fantasy/plate",
+    "chisel:fantasy/block",
+    "chisel:fantasy/bricks_chaotic",
+    "chisel:fantasy/bricks_wear"
+  ]
+}

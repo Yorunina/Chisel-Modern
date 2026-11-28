@@ -1,0 +1,18 @@
+{
+  "values": [
+    "chisel:bookshelf_oak/rainbow",
+    "chisel:bookshelf_oak/novice_necromancer",
+    "chisel:bookshelf_oak/necromancer",
+    "chisel:bookshelf_oak/redtomes",
+    "chisel:bookshelf_oak/abandoned",
+    "chisel:bookshelf_oak/hoarder",
+    "chisel:bookshelf_oak/brim",
+    "chisel:bookshelf_oak/historian",
+    "chisel:bookshelf_oak/cans",
+    "chisel:bookshelf_oak/papers",
+    {
+      "id": "minecraft:bookshelf",
+      "required": false
+    }
+  ]
+}

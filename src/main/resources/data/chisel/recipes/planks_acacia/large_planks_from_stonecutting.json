@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "tag": "chisel:carving/planks_acacia"
+  },
+  "result": "chisel:planks_acacia/large_planks"
+}

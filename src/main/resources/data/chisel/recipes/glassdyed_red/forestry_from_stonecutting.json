@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "tag": "chisel:carving/glassdyed_red"
+  },
+  "result": "chisel:glassdyed_red/forestry"
+}

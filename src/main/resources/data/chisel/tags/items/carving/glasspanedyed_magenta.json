@@ -1,0 +1,14 @@
+{
+  "values": [
+    "chisel:glasspanedyed_magenta/bubble",
+    "chisel:glasspanedyed_magenta/panel",
+    "chisel:glasspanedyed_magenta/panel_fancy",
+    "chisel:glasspanedyed_magenta/quad",
+    "chisel:glasspanedyed_magenta/quad_fancy",
+    "chisel:glasspanedyed_magenta/transparent",
+    {
+      "id": "minecraft:magenta_stained_glass_pane",
+      "required": false
+    }
+  ]
+}

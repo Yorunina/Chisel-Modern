@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "tag": "chisel:carving/wool_purple"
+  },
+  "result": "chisel:wool_purple/llama"
+}

@@ -10,6 +10,7 @@ import com.leclowndu93150.chisel.client.gui.HitechChiselScreen;
 import com.leclowndu93150.chisel.command.ChiselDebugCommands;
 import com.leclowndu93150.chisel.compat.ChiselRebornCompat;
 import com.leclowndu93150.chisel.client.particle.HolystoneStarParticle;
+import com.leclowndu93150.chisel.compat.kubejs.KubeJSCompat;
 import com.leclowndu93150.chisel.init.ChiselBlockEntities;
 import com.leclowndu93150.chisel.init.ChiselBlocks;
 import com.leclowndu93150.chisel.init.ChiselCreativeTabs;
@@ -59,7 +60,7 @@ public class Chisel {
         MinecraftForge.EVENT_BUS.addListener(this::registerCommands);
 
         ChiselRebornCompat.init();
-
+        KubeJSCompat.getHandler();
         ChiselNetwork.register();
 
         ChiselRegistries.BLOCKS.register(modEventBus);

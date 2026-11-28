@@ -1,0 +1,14 @@
+{
+  "values": [
+    "chisel:glass_stained_lime/panel",
+    "chisel:glass_stained_lime/framed",
+    "chisel:glass_stained_lime/streaks",
+    "chisel:glass_stained_lime/rough",
+    "chisel:glass_stained_lime/brick",
+    "chisel:glass_stained_lime/clear",
+    {
+      "id": "minecraft:lime_stained_glass",
+      "required": false
+    }
+  ]
+}

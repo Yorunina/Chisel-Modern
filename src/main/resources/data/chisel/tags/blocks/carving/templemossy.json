@@ -1,0 +1,20 @@
+{
+  "values": [
+    "chisel:templemossy/cobble",
+    "chisel:templemossy/ornate",
+    "chisel:templemossy/plate",
+    "chisel:templemossy/plate_cracked",
+    "chisel:templemossy/bricks",
+    "chisel:templemossy/large_bricks",
+    "chisel:templemossy/weared_bricks",
+    "chisel:templemossy/disarray_bricks",
+    "chisel:templemossy/column",
+    "chisel:templemossy/stand",
+    "chisel:templemossy/tiles",
+    "chisel:templemossy/smalltiles",
+    "chisel:templemossy/tiles_light",
+    "chisel:templemossy/smalltiles_light",
+    "chisel:templemossy/stand_creeper",
+    "chisel:templemossy/stand_mosaic"
+  ]
+}

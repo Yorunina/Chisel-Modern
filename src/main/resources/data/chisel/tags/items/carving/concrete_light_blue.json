@@ -1,0 +1,41 @@
+{
+  "values": [
+    "chisel:concrete_light_blue/cracked",
+    "chisel:concrete_light_blue/solid_bricks",
+    "chisel:concrete_light_blue/small_bricks",
+    "chisel:concrete_light_blue/soft_bricks",
+    "chisel:concrete_light_blue/cracked_bricks",
+    "chisel:concrete_light_blue/triple_bricks",
+    "chisel:concrete_light_blue/encased_bricks",
+    "chisel:concrete_light_blue/chaotic_bricks",
+    "chisel:concrete_light_blue/array",
+    "chisel:concrete_light_blue/tiles_medium",
+    "chisel:concrete_light_blue/tiles_large",
+    "chisel:concrete_light_blue/tiles_small",
+    "chisel:concrete_light_blue/chaotic_medium",
+    "chisel:concrete_light_blue/chaotic_small",
+    "chisel:concrete_light_blue/braid",
+    "chisel:concrete_light_blue/dent",
+    "chisel:concrete_light_blue/french_1",
+    "chisel:concrete_light_blue/french_2",
+    "chisel:concrete_light_blue/jellybean",
+    "chisel:concrete_light_blue/layers",
+    "chisel:concrete_light_blue/mosaic",
+    "chisel:concrete_light_blue/ornate",
+    "chisel:concrete_light_blue/panel",
+    "chisel:concrete_light_blue/road",
+    "chisel:concrete_light_blue/slanted",
+    "chisel:concrete_light_blue/zag",
+    "chisel:concrete_light_blue/circular",
+    "chisel:concrete_light_blue/circularct",
+    "chisel:concrete_light_blue/weaver",
+    "chisel:concrete_light_blue/pillar",
+    "chisel:concrete_light_blue/twisted",
+    "chisel:concrete_light_blue/prism",
+    "chisel:concrete_light_blue/cuts",
+    {
+      "id": "minecraft:light_blue_concrete",
+      "required": false
+    }
+  ]
+}

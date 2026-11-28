@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "tag": "chisel:carving/wool_pink"
+  },
+  "result": "chisel:wool_pink/legacy"
+}

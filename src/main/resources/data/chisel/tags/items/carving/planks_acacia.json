@@ -1,0 +1,23 @@
+{
+  "values": [
+    "chisel:planks_acacia/large_planks",
+    "chisel:planks_acacia/crude_horizontal_planks",
+    "chisel:planks_acacia/vertical_planks",
+    "chisel:planks_acacia/crude_vertical_planks",
+    "chisel:planks_acacia/encased_planks",
+    "chisel:planks_acacia/encased_large_planks",
+    "chisel:planks_acacia/braced_planks",
+    "chisel:planks_acacia/shipping_crate",
+    "chisel:planks_acacia/paneling",
+    "chisel:planks_acacia/crude_paneling",
+    "chisel:planks_acacia/stacked",
+    "chisel:planks_acacia/smooth",
+    "chisel:planks_acacia/encased_smooth",
+    "chisel:planks_acacia/braid",
+    "chisel:planks_acacia/log_cabin",
+    {
+      "id": "minecraft:acacia_planks",
+      "required": false
+    }
+  ]
+}

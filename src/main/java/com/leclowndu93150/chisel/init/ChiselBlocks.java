@@ -1230,6 +1230,7 @@ public class ChiselBlocks {
                     .variation("streaks", "Streaks")
                     .variation("rough", "Rough")
                     .variation("brick", "Brick")
+                    .variation("clear",  "Clear")
                     .build()
     );
 

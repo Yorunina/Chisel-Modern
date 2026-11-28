@@ -1,0 +1,15 @@
+{
+  "values": [
+    "chisel:icepillar/plainplain",
+    "chisel:icepillar/plaingreek",
+    "chisel:icepillar/greekplain",
+    "chisel:icepillar/greekgreek",
+    "chisel:icepillar/convexplain",
+    "chisel:icepillar/carved",
+    "chisel:icepillar/ornamental",
+    {
+      "id": "minecraft:ice",
+      "required": false
+    }
+  ]
+}

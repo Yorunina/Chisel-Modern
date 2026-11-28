@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "tag": "chisel:carving/glass_stained_lime"
+  },
+  "result": "chisel:glass_stained_lime/brick"
+}

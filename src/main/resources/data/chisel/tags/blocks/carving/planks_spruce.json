@@ -1,0 +1,23 @@
+{
+  "values": [
+    "chisel:planks_spruce/large_planks",
+    "chisel:planks_spruce/crude_horizontal_planks",
+    "chisel:planks_spruce/vertical_planks",
+    "chisel:planks_spruce/crude_vertical_planks",
+    "chisel:planks_spruce/encased_planks",
+    "chisel:planks_spruce/encased_large_planks",
+    "chisel:planks_spruce/braced_planks",
+    "chisel:planks_spruce/shipping_crate",
+    "chisel:planks_spruce/paneling",
+    "chisel:planks_spruce/crude_paneling",
+    "chisel:planks_spruce/stacked",
+    "chisel:planks_spruce/smooth",
+    "chisel:planks_spruce/encased_smooth",
+    "chisel:planks_spruce/braid",
+    "chisel:planks_spruce/log_cabin",
+    {
+      "id": "minecraft:spruce_planks",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "values": [
+    "chisel:metals_tin/caution",
+    "chisel:metals_tin/crate",
+    "chisel:metals_tin/thermal",
+    "chisel:metals_tin/machine",
+    "chisel:metals_tin/badgreggy",
+    "chisel:metals_tin/bolted",
+    "chisel:metals_tin/scaffold",
+    {
+      "id": "#forge:storage_blocks/tin",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "tag": "chisel:carving/glass_stained_gray"
+  },
+  "result": "chisel:glass_stained_gray/rough"
+}

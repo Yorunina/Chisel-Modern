@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "tag": "chisel:carving/sandstonered_scribbles"
+  },
+  "result": "chisel:sandstonered_scribbles/scribbles_11"
+}

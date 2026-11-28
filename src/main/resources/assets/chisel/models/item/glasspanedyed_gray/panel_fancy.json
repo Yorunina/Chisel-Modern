@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "chisel:block/glasspanedyed/gray/panel_fancy-side"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "values": [
+    "chisel:metals_platinum/caution",
+    "chisel:metals_platinum/crate",
+    "chisel:metals_platinum/thermal",
+    "chisel:metals_platinum/machine",
+    "chisel:metals_platinum/badgreggy",
+    "chisel:metals_platinum/bolted",
+    "chisel:metals_platinum/scaffold",
+    {
+      "id": "#forge:storage_blocks/platinum",
+      "required": false
+    }
+  ]
+}

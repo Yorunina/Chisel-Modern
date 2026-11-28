@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "chisel:block/metals/silver/thermal-bottom",
+    "side": "chisel:block/metals/silver/thermal-side",
+    "top": "chisel:block/metals/silver/thermal-top"
+  }
+}

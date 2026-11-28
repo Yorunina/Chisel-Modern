@@ -1,0 +1,19 @@
+{
+  "values": [
+    "chisel:warning/radiation",
+    "chisel:warning/biohazard",
+    "chisel:warning/fire",
+    "chisel:warning/explosion",
+    "chisel:warning/death",
+    "chisel:warning/falling",
+    "chisel:warning/fall",
+    "chisel:warning/voltage",
+    "chisel:warning/generic",
+    "chisel:warning/acid",
+    "chisel:warning/underconstruction",
+    "chisel:warning/sound",
+    "chisel:warning/noentry",
+    "chisel:warning/cryogenic",
+    "chisel:warning/oxygen"
+  ]
+}

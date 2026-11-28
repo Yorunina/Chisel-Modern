@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "tag": "chisel:carving/technical"
+  },
+  "result": "chisel:technical/spinningstuffanim"
+}

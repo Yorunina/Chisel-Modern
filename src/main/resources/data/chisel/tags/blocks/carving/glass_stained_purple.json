@@ -1,0 +1,14 @@
+{
+  "values": [
+    "chisel:glass_stained_purple/panel",
+    "chisel:glass_stained_purple/framed",
+    "chisel:glass_stained_purple/streaks",
+    "chisel:glass_stained_purple/rough",
+    "chisel:glass_stained_purple/brick",
+    "chisel:glass_stained_purple/clear",
+    {
+      "id": "minecraft:purple_stained_glass",
+      "required": false
+    }
+  ]
+}

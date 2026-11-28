@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "chisel:block/fantasy2/brick_wear_top",
+    "side": "chisel:block/fantasy2/brick_wear_side"
+  }
+}

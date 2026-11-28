@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "tag": "chisel:carving/metals_cobalt"
+  },
+  "result": "chisel:metals_cobalt/caution"
+}

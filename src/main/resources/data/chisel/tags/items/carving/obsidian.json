@@ -1,0 +1,23 @@
+{
+  "values": [
+    "chisel:obsidian/pillar",
+    "chisel:obsidian/pillar-quartz",
+    "chisel:obsidian/chiseled",
+    "chisel:obsidian/panel-shiny",
+    "chisel:obsidian/panel",
+    "chisel:obsidian/chunks",
+    "chisel:obsidian/growth",
+    "chisel:obsidian/crystal",
+    "chisel:obsidian/map-a",
+    "chisel:obsidian/map-b",
+    "chisel:obsidian/panel-light",
+    "chisel:obsidian/blocks",
+    "chisel:obsidian/tiles",
+    "chisel:obsidian/greek",
+    "chisel:obsidian/crate",
+    {
+      "id": "minecraft:obsidian",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "chisel:block/fantasy/plate_top",
+    "side": "chisel:block/fantasy/plate_side"
+  }
+}

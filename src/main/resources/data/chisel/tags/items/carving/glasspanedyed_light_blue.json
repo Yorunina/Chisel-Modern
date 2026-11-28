@@ -1,0 +1,14 @@
+{
+  "values": [
+    "chisel:glasspanedyed_light_blue/bubble",
+    "chisel:glasspanedyed_light_blue/panel",
+    "chisel:glasspanedyed_light_blue/panel_fancy",
+    "chisel:glasspanedyed_light_blue/quad",
+    "chisel:glasspanedyed_light_blue/quad_fancy",
+    "chisel:glasspanedyed_light_blue/transparent",
+    {
+      "id": "minecraft:light_blue_stained_glass_pane",
+      "required": false
+    }
+  ]
+}

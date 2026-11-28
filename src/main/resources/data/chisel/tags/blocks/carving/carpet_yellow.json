@@ -1,0 +1,10 @@
+{
+  "values": [
+    "chisel:carpet_yellow/legacy",
+    "chisel:carpet_yellow/llama",
+    {
+      "id": "minecraft:yellow_carpet",
+      "required": false
+    }
+  ]
+}

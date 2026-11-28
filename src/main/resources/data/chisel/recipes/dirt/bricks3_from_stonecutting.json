@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "tag": "chisel:carving/dirt"
+  },
+  "result": "chisel:dirt/bricks3"
+}

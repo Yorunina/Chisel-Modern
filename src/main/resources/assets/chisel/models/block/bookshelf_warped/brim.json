@@ -1,0 +1,6 @@
+{
+  "parent": "chisel:block/bookshelf_base_warped",
+  "textures": {
+    "overlay": "chisel:block/bookshelf/brim"
+  }
+}

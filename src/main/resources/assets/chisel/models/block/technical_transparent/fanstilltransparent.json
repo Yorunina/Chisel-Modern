@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "end": "chisel:block/technical_transparent/fanstilltransparent-top",
+    "side": "chisel:block/technical_transparent/fanstilltransparent-side"
+  }
+}

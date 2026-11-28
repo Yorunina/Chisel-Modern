@@ -1,0 +1,15 @@
+{
+  "values": [
+    "chisel:metals_lead/caution",
+    "chisel:metals_lead/crate",
+    "chisel:metals_lead/thermal",
+    "chisel:metals_lead/machine",
+    "chisel:metals_lead/badgreggy",
+    "chisel:metals_lead/bolted",
+    "chisel:metals_lead/scaffold",
+    {
+      "id": "#forge:storage_blocks/lead",
+      "required": false
+    }
+  ]
+}

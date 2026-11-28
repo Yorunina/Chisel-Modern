@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "tag": "chisel:carving/metals_copper"
+  },
+  "result": "chisel:metals_copper/crate"
+}

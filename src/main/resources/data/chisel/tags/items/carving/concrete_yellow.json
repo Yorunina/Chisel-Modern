@@ -1,0 +1,41 @@
+{
+  "values": [
+    "chisel:concrete_yellow/cracked",
+    "chisel:concrete_yellow/solid_bricks",
+    "chisel:concrete_yellow/small_bricks",
+    "chisel:concrete_yellow/soft_bricks",
+    "chisel:concrete_yellow/cracked_bricks",
+    "chisel:concrete_yellow/triple_bricks",
+    "chisel:concrete_yellow/encased_bricks",
+    "chisel:concrete_yellow/chaotic_bricks",
+    "chisel:concrete_yellow/array",
+    "chisel:concrete_yellow/tiles_medium",
+    "chisel:concrete_yellow/tiles_large",
+    "chisel:concrete_yellow/tiles_small",
+    "chisel:concrete_yellow/chaotic_medium",
+    "chisel:concrete_yellow/chaotic_small",
+    "chisel:concrete_yellow/braid",
+    "chisel:concrete_yellow/dent",
+    "chisel:concrete_yellow/french_1",
+    "chisel:concrete_yellow/french_2",
+    "chisel:concrete_yellow/jellybean",
+    "chisel:concrete_yellow/layers",
+    "chisel:concrete_yellow/mosaic",
+    "chisel:concrete_yellow/ornate",
+    "chisel:concrete_yellow/panel",
+    "chisel:concrete_yellow/road",
+    "chisel:concrete_yellow/slanted",
+    "chisel:concrete_yellow/zag",
+    "chisel:concrete_yellow/circular",
+    "chisel:concrete_yellow/circularct",
+    "chisel:concrete_yellow/weaver",
+    "chisel:concrete_yellow/pillar",
+    "chisel:concrete_yellow/twisted",
+    "chisel:concrete_yellow/prism",
+    "chisel:concrete_yellow/cuts",
+    {
+      "id": "minecraft:yellow_concrete",
+      "required": false
+    }
+  ]
+}

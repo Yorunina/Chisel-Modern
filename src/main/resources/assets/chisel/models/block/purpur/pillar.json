@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "chisel:block/purpur/pillar-top",
+    "side": "chisel:block/purpur/pillar-side"
+  }
+}

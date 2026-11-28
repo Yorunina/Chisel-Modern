@@ -1,0 +1,41 @@
+{
+  "values": [
+    "chisel:concrete_magenta/cracked",
+    "chisel:concrete_magenta/solid_bricks",
+    "chisel:concrete_magenta/small_bricks",
+    "chisel:concrete_magenta/soft_bricks",
+    "chisel:concrete_magenta/cracked_bricks",
+    "chisel:concrete_magenta/triple_bricks",
+    "chisel:concrete_magenta/encased_bricks",
+    "chisel:concrete_magenta/chaotic_bricks",
+    "chisel:concrete_magenta/array",
+    "chisel:concrete_magenta/tiles_medium",
+    "chisel:concrete_magenta/tiles_large",
+    "chisel:concrete_magenta/tiles_small",
+    "chisel:concrete_magenta/chaotic_medium",
+    "chisel:concrete_magenta/chaotic_small",
+    "chisel:concrete_magenta/braid",
+    "chisel:concrete_magenta/dent",
+    "chisel:concrete_magenta/french_1",
+    "chisel:concrete_magenta/french_2",
+    "chisel:concrete_magenta/jellybean",
+    "chisel:concrete_magenta/layers",
+    "chisel:concrete_magenta/mosaic",
+    "chisel:concrete_magenta/ornate",
+    "chisel:concrete_magenta/panel",
+    "chisel:concrete_magenta/road",
+    "chisel:concrete_magenta/slanted",
+    "chisel:concrete_magenta/zag",
+    "chisel:concrete_magenta/circular",
+    "chisel:concrete_magenta/circularct",
+    "chisel:concrete_magenta/weaver",
+    "chisel:concrete_magenta/pillar",
+    "chisel:concrete_magenta/twisted",
+    "chisel:concrete_magenta/prism",
+    "chisel:concrete_magenta/cuts",
+    {
+      "id": "minecraft:magenta_concrete",
+      "required": false
+    }
+  ]
+}

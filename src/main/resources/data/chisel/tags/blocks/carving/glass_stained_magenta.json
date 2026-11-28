@@ -1,0 +1,14 @@
+{
+  "values": [
+    "chisel:glass_stained_magenta/panel",
+    "chisel:glass_stained_magenta/framed",
+    "chisel:glass_stained_magenta/streaks",
+    "chisel:glass_stained_magenta/rough",
+    "chisel:glass_stained_magenta/brick",
+    "chisel:glass_stained_magenta/clear",
+    {
+      "id": "minecraft:magenta_stained_glass",
+      "required": false
+    }
+  ]
+}

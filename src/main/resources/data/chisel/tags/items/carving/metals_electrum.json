@@ -1,0 +1,15 @@
+{
+  "values": [
+    "chisel:metals_electrum/caution",
+    "chisel:metals_electrum/crate",
+    "chisel:metals_electrum/thermal",
+    "chisel:metals_electrum/machine",
+    "chisel:metals_electrum/badgreggy",
+    "chisel:metals_electrum/bolted",
+    "chisel:metals_electrum/scaffold",
+    {
+      "id": "#forge:storage_blocks/electrum",
+      "required": false
+    }
+  ]
+}

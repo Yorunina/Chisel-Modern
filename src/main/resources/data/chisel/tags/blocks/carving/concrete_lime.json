@@ -1,0 +1,41 @@
+{
+  "values": [
+    "chisel:concrete_lime/cracked",
+    "chisel:concrete_lime/solid_bricks",
+    "chisel:concrete_lime/small_bricks",
+    "chisel:concrete_lime/soft_bricks",
+    "chisel:concrete_lime/cracked_bricks",
+    "chisel:concrete_lime/triple_bricks",
+    "chisel:concrete_lime/encased_bricks",
+    "chisel:concrete_lime/chaotic_bricks",
+    "chisel:concrete_lime/array",
+    "chisel:concrete_lime/tiles_medium",
+    "chisel:concrete_lime/tiles_large",
+    "chisel:concrete_lime/tiles_small",
+    "chisel:concrete_lime/chaotic_medium",
+    "chisel:concrete_lime/chaotic_small",
+    "chisel:concrete_lime/braid",
+    "chisel:concrete_lime/dent",
+    "chisel:concrete_lime/french_1",
+    "chisel:concrete_lime/french_2",
+    "chisel:concrete_lime/jellybean",
+    "chisel:concrete_lime/layers",
+    "chisel:concrete_lime/mosaic",
+    "chisel:concrete_lime/ornate",
+    "chisel:concrete_lime/panel",
+    "chisel:concrete_lime/road",
+    "chisel:concrete_lime/slanted",
+    "chisel:concrete_lime/zag",
+    "chisel:concrete_lime/circular",
+    "chisel:concrete_lime/circularct",
+    "chisel:concrete_lime/weaver",
+    "chisel:concrete_lime/pillar",
+    "chisel:concrete_lime/twisted",
+    "chisel:concrete_lime/prism",
+    "chisel:concrete_lime/cuts",
+    {
+      "id": "minecraft:lime_concrete",
+      "required": false
+    }
+  ]
+}

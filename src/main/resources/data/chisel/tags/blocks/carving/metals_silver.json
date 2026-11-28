@@ -1,0 +1,15 @@
+{
+  "values": [
+    "chisel:metals_silver/caution",
+    "chisel:metals_silver/crate",
+    "chisel:metals_silver/thermal",
+    "chisel:metals_silver/machine",
+    "chisel:metals_silver/badgreggy",
+    "chisel:metals_silver/bolted",
+    "chisel:metals_silver/scaffold",
+    {
+      "id": "#forge:storage_blocks/silver",
+      "required": false
+    }
+  ]
+}

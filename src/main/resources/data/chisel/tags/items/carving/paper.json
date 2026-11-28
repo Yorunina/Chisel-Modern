@@ -1,0 +1,13 @@
+{
+  "values": [
+    "chisel:paper/box",
+    "chisel:paper/throughmiddle",
+    "chisel:paper/cross",
+    "chisel:paper/sixsections",
+    "chisel:paper/vertical",
+    "chisel:paper/horizontal",
+    "chisel:paper/floral",
+    "chisel:paper/plain",
+    "chisel:paper/door"
+  ]
+}
