@@ -1,5 +1,5 @@
 {
-  "parent": "chisel:cube_ctm",
+  "parent": "chisel:block/cube_ctm",
   "textures": {
     "all": "chisel:block/backrooms/light/lit",
     "connected_tex": "chisel:block/backrooms/light/lit-ctm"
