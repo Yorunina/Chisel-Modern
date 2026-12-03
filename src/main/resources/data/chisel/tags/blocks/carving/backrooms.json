@@ -1,0 +1,9 @@
+{
+  "values": [
+    "chisel:backrooms/wallpaper",
+    "chisel:backrooms/ceiling",
+    "chisel:backrooms_carpet/plain",
+    "chisel:backrooms_light/lit",
+    "chisel:backrooms_light_dim/lit"
+  ]
+}
