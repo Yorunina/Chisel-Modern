@@ -1901,6 +1901,11 @@
     "chisel:ironpane/classic",
     "chisel:ironpane/classicnew",
     "chisel:ironpane/fence",
-    "chisel:ironpane/modern"
+    "chisel:ironpane/modern",
+    "chisel:backrooms/wallpaper",
+    "chisel:backrooms/ceiling",
+    "chisel:backrooms_carpet/plain",
+    "chisel:backrooms_light/lit",
+    "chisel:backrooms_light_dim/lit"
   ]
 }

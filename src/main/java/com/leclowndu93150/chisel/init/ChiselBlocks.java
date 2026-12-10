@@ -1524,6 +1524,52 @@ public class ChiselBlocks {
                 .collect(Collectors.toList());
     }
 
+    private static final TagKey<Block> BACKROOMS_CARVING = BlockTags.create(new ResourceLocation("chisel", "carving/backrooms"));
+
+    public static final ChiselBlockType<BlockCarvable> BACKROOMS = registerType(
+            new ChiselBlockType<BlockCarvable>("backrooms")
+                    .groupName("Backrooms Wall")
+                    .properties(() -> Blocks.STONE)
+                    .tag(BlockTags.MINEABLE_WITH_PICKAXE)
+                    .carvingGroup(BACKROOMS_CARVING)
+                    .variation("wallpaper", "Wallpaper", cubeBottomTop("wallpaper", "wallpaper_top_and_bottom", "wallpaper_top_and_bottom"))
+                    .variation("ceiling", "Ceiling", simpleBlock())
+                    .build()
+    );
+
+    public static final ChiselBlockType<BlockCarvable> BACKROOMS_CARPET = registerType(
+            new ChiselBlockType<BlockCarvable>("backrooms/carpet")
+                    .groupName("Backrooms Carpet")
+                    .properties(BlockBehaviour.Properties.of()
+                            .mapColor(MapColor.COLOR_YELLOW)
+                            .strength(2.0f, 6.0f)
+                            .sound(SoundType.WOOL))
+                    .tag(BlockTags.MINEABLE_WITH_PICKAXE)
+                    .carvingGroup(BACKROOMS_CARVING)
+                    .variation("plain", "Plain")
+                    .build()
+    );
+
+    public static final ChiselBlockType<BlockCarvable> BACKROOMS_LIGHT = registerType(
+            new ChiselBlockType<BlockCarvable>("backrooms/light")
+                    .groupName("Backrooms Light")
+                    .properties(() -> Blocks.GLOWSTONE)
+                    .tag(BlockTags.MINEABLE_WITH_PICKAXE)
+                    .carvingGroup(BACKROOMS_CARVING)
+                    .variation("lit", "Lit", ctm("lit"))
+                    .build()
+    );
+
+    public static final ChiselBlockType<BlockCarvable> BACKROOMS_LIGHT_DIM = registerType(
+            new ChiselBlockType<BlockCarvable>("backrooms/light_dim")
+                    .groupName("Backrooms Light (Dim)")
+                    .properties(BlockBehaviour.Properties.copy(Blocks.GLOWSTONE).lightLevel(state -> 1))
+                    .tag(BlockTags.MINEABLE_WITH_PICKAXE)
+                    .carvingGroup(BACKROOMS_CARVING)
+                    .variation("lit", "Lit", ctm("lit"))
+                    .build()
+    );
+
     public static final RegistryObject<BlockAutoChisel> AUTO_CHISEL = ChiselRegistries.BLOCKS.register("auto_chisel",
             () -> new BlockAutoChisel(BlockBehaviour.Properties.of()
                     .mapColor(MapColor.METAL)
