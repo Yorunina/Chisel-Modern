@@ -29,7 +29,7 @@ import java.util.*;
 @Mod.EventBusSubscriber(modid = Chisel.MODID, value = Dist.CLIENT)
 public final class LuminousPortalRenderer {
     private static final Map<ChunkPos, List<BlockPos>> chunks = new HashMap<>();
-    private static final RenderType glow = RenderType.entityTranslucentEmissive(Chisel.id("textures/portal_white.png"));
+    private static final RenderType glow = RenderType.entityTranslucentEmissive(Chisel.id("textures/portal_strands.png"));
     private static final Map<String, RenderType[]> skies = new HashMap<>();
     private static final float[] depths = {12, 3.8f, .8f};
     private static final float[] spans = {28, 17.6f, 11.6f};
@@ -129,6 +129,7 @@ public final class LuminousPortalRenderer {
         }
         if (emitters.isEmpty()) return;
         emitters.sort(Comparator.comparingDouble(Face::distance).reversed());
+
         var buffer = source.getBuffer(glow);
         for (var face : emitters) {
             transform(stack, camera, face);
@@ -222,10 +223,11 @@ public final class LuminousPortalRenderer {
     }
 
     private static void plane(VertexConsumer b, PoseStack.Pose m, float y, int rgb, int alpha) {
-        vertex(b,m,-.5f,y,-.5f,0,0,rgb,alpha);
-        vertex(b,m,-.5f,y,.5f,0,1,rgb,alpha);
-        vertex(b,m,.5f,y,.5f,1,1,rgb,alpha);
-        vertex(b,m,.5f,y,-.5f,1,0,rgb,alpha);
+        float white = 4f / 256;
+        vertex(b,m,-.5f,y,-.5f,white,white,rgb,alpha);
+        vertex(b,m,-.5f,y,.5f,white,white,rgb,alpha);
+        vertex(b,m,.5f,y,.5f,white,white,rgb,alpha);
+        vertex(b,m,.5f,y,-.5f,white,white,rgb,alpha);
     }
 
     private static int brighten(int rgb, float f) {
@@ -248,38 +250,66 @@ public final class LuminousPortalRenderer {
         }
     }
 
-    private static void thread(VertexConsumer b, PoseStack.Pose m, float x, float z, float w, float length, int rgb, int alpha) {
-        for (int axis = 0; axis < 2; axis++) {
-            float u = axis == 0 ? w : 0, d = axis == 0 ? 0 : w;
-            vertex(b,m,x-u,0,z-d,0,0,rgb,alpha);
-            vertex(b,m,x+u,0,z+d,1,0,rgb,alpha);
-            vertex(b,m,x+u*.38f,length,z+d*.38f,1,1,rgb,0);
-            vertex(b,m,x-u*.38f,length,z-d*.38f,0,1,rgb,0);
+    private record Strand(float x, float z, float phase, float length, float width, float tint) {}
+
+    private static final class Patterns {
+        static final Strand[][] TABLE = create();
+
+        static Strand[][] create() {
+            Strand[][] patterns = new Strand[64][96];
+            Random random = new Random(5923L);
+            for (var pattern : patterns) {
+                for (int i = 0; i < pattern.length; i++) {
+                    int cell = i * 37 % 100;
+                    float x = (cell % 10 + .14f + .72f * random.nextFloat()) * .094f - .47f;
+                    float z = (cell / 10 + .14f + .72f * random.nextFloat()) * .094f - .47f;
+                    pattern[i] = new Strand(x, z, random.nextFloat() * Mth.TWO_PI, .8f + 2.65f * random.nextFloat(),
+                            .0035f + .006f * random.nextFloat(), .24f + .33f * random.nextFloat());
+                }
+            }
+            return patterns;
         }
+    }
+
+    private static void ribbon(VertexConsumer b, PoseStack.Pose m, float x, float z, float dx, float dz,
+                               float length, int rgb, int alpha, float u, float v, float u1, float v1, float tip) {
+        vertex(b, m, x-dx, 0, z-dz, u, v, rgb, alpha);
+        vertex(b, m, x+dx, 0, z+dz, u1, v, rgb, alpha);
+        vertex(b, m, x+dx*tip, length, z+dz*tip, u1, v1, rgb, alpha);
+        vertex(b, m, x-dx*tip, length, z-dz*tip, u, v1, rgb, alpha);
     }
 
     private static void strands(VertexConsumer b, PoseStack.Pose m, Face face, int rgb, float t, float fade, int detail) {
         float breath = Mth.sin(t);
-        int base = brighten(rgb, .91f + .025f * breath);
-
-        var random = new Random(face.pos.asLong() ^ 5923L);
-        int count = detail == 2 ? 96 : detail == 1 ? 40 : 16;
-        for (int i = 0; i < count; i++) {
-            int cell = i * 37 % 100;
-            float x = (cell % 10 + .14f + .72f * random.nextFloat()) * .094f - .47f;
-            float z = (cell / 10 + .14f + .72f * random.nextFloat()) * .094f - .47f;
-            float pulse = Mth.sin(t + random.nextFloat() * Mth.TWO_PI);
-            float length = (.8f + 2.65f * random.nextFloat()) * (1 + .095f * breath + .12f * pulse);
-            length = Math.min(length, face.reach - .002f);
-            float w = .0035f + .006f * random.nextFloat();
-            int alpha = (int) ((180 + 43 * pulse + 30 * breath) * fade);
-            int core = brighten(rgb, .24f + .33f * random.nextFloat());
-            if (!face.inset && detail == 2) {
-                thread(b,m,x,z,.048f,.30f+.06f*pulse,base,(int)((43+6*breath)*fade));
-                thread(b,m,x,z,.029f,.15f+.02f*pulse,base,(int)(108*fade));
+        Strand[] pattern = Patterns.TABLE[(int) Mth.getSeed(face.pos) & 63];
+        float limit = face.reach - .002f;
+        if (detail < 2) {
+            int pairs = detail == 1 ? 8 : 3;
+            for (int i = 0; i < pairs; i++) {
+                Strand strand = pattern[i];
+                float pulse = Mth.sin(t + strand.phase);
+                float length = Math.min(limit, 3.2f + .29f * breath + .32f * pulse);
+                int alpha = (int) ((190 + 30 * pulse + 26 * breath) * fade);
+                int core = brighten(rgb, strand.tint);
+                float u = (i & 1) * .5f;
+                float v = .5f + (i & 2) * .125f;
+                float offset = (i + .5f + strand.x * .5f) / pairs - .5f;
+                ribbon(b, m, 0, offset, .49f, 0, length, core, alpha, u, v, u+.5f, v+63f/256, 1);
+                ribbon(b, m, -offset, 0, 0, .49f, length, core, alpha, u+.5f, v, u, v+63f/256, 1);
             }
-            if (detail > 0) thread(b,m,x,z,w*3.6f,length*.85f,core,alpha/7);
-            thread(b,m,x,z,w,length,core,alpha);
+            return;
+        }
+        for (Strand strand : pattern) {
+            float pulse = Mth.sin(t + strand.phase);
+            float length = Math.min(limit, strand.length * (1 + .095f * breath + .12f * pulse));
+            float width = strand.width * 2.9f;
+            int alpha = (int) ((180 + 43 * pulse + 30 * breath) * fade);
+            int core = brighten(rgb, strand.tint);
+            float u = (face.inset ? 0 : .25f) + (strand.tint > .43f ? .5f : 0);
+            float u1 = u + 57f / 256;
+            u += 7f / 256;
+            ribbon(b, m, strand.x, strand.z, width, 0, length, core, alpha, u, 0, u1, .498f, .38f);
+            ribbon(b, m, strand.x, strand.z, 0, width, length, core, alpha, u, 0, u1, .498f, .38f);
         }
     }
 }
