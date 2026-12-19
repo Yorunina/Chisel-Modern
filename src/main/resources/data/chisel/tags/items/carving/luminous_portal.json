@@ -1,0 +1,17 @@
+{
+  "values": [
+    "chisel:luminous_portal/fog_gold",
+    "chisel:luminous_portal/fog_white",
+    "chisel:luminous_portal/fog_red",
+    "chisel:luminous_portal/fog_blue",
+    "chisel:luminous_portal/fog_violet",
+    "chisel:luminous_portal/strand_gold",
+    "chisel:luminous_portal/strand_white",
+    "chisel:luminous_portal/strand_red",
+    "chisel:luminous_portal/strand_blue",
+    "chisel:luminous_portal/strand_violet",
+    "chisel:luminous_portal/veil",
+    "chisel:luminous_portal/cliffs",
+    "chisel:luminous_portal/hercules"
+  ]
+}

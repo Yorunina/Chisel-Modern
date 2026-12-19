@@ -25,6 +25,9 @@ public class ChiselBlockStateProvider extends BlockStateProvider {
     @Override
     protected void registerStatesAndModels() {
         for (ChiselBlockType<?> blockType : ChiselBlocks.ALL_BLOCK_TYPES) {
+            if (blockType == ChiselBlocks.LUMINOUS_PORTAL) {
+                continue; // Hand-authored models and blockstates.
+            }
             ChiselModelTemplates.ModelTemplate defaultTemplate = blockType.getDefaultModelTemplate();
             for (RegistryObject<?> registryObject : blockType.getAllBlocks()) {
                 Block block = (Block) registryObject.get();

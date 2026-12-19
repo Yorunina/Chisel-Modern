@@ -11,6 +11,12 @@ import java.util.Map;
 
 @Mod.EventBusSubscriber(modid = Chisel.MODID, bus = Mod.EventBusSubscriber.Bus.MOD)
 public class ChiselConfig {
+    private static final ForgeConfigSpec.Builder CLIENT = new ForgeConfigSpec.Builder();
+    public static final ForgeConfigSpec.IntValue PORTAL_QUALITY = CLIENT
+            .comment("Luminous portal effects: 0 = static, 1 = reduced, 2 = full")
+            .defineInRange("luminousPortalQuality", 2, 0, 2);
+    static final ForgeConfigSpec CLIENT_SPEC = CLIENT.build();
+
     private static final ForgeConfigSpec.Builder BUILDER = new ForgeConfigSpec.Builder();
 
     private static final ForgeConfigSpec.DoubleValue CONCRETE_VELOCITY_MULT = BUILDER
