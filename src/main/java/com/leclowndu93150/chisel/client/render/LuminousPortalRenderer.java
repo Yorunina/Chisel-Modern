@@ -114,13 +114,14 @@ public final class LuminousPortalRenderer {
             }
         }
         var source = mc.renderBuffers().bufferSource();
+        float skyTime = (level.getGameTime() % 7200 + event.getPartialTick()) * (Mth.TWO_PI / 7200);
         for (var group : windows.entrySet()) {
             var layers = skies.computeIfAbsent(group.getKey(), LuminousPortalRenderer::skyLayers);
             for (int layer = 0; layer < layers.length; layer++) {
                 var buffer = source.getBuffer(layers[layer]);
                 for (var face : group.getValue()) {
                     transform(stack, camera, face);
-                    window(buffer, stack.last(), camera, face, layer);
+                    window(buffer, stack.last(), camera, face, layer, skyTime);
                     stack.popPose();
                 }
                 source.endBatch(layers[layer]);
@@ -168,7 +169,7 @@ public final class LuminousPortalRenderer {
         return layers;
     }
 
-    private static void window(VertexConsumer b, PoseStack.Pose m, Vec3 camera, Face face, int i) {
+    private static void window(VertexConsumer b, PoseStack.Pose m, Vec3 camera, Face face, int i, float time) {
         var inverse = face.dir.getRotation().conjugate();
         Vec3 center = Vec3.atCenterOf(face.pos);
         Vector3f eye = camera.subtract(center).toVector3f().rotate(inverse);
@@ -179,11 +180,40 @@ public final class LuminousPortalRenderer {
         double v = .5 + (center.dot(Vec3.atLowerCornerOf(down.getNormal())) - eye.z * k) / spans[i];
         float r = (float) ((1 + k) * .5 / spans[i]);
         float x = (float) (u - Math.floor(u)), z = (float) (v - Math.floor(v));
-        float h = i * .001f;
-        vertex(b,m,-.5f,h,-.5f,x-r,z-r,0xffffff,255);
-        vertex(b,m,-.5f,h,.5f,x-r,z+r,0xffffff,255);
-        vertex(b,m,.5f,h,.5f,x+r,z+r,0xffffff,255);
-        vertex(b,m,.5f,h,-.5f,x+r,z-r,0xffffff,255);
+        if (i == 0) {
+            x += .021f * Mth.sin(time * 2);
+            z += .009f * Mth.sin(time * 3);
+        }
+        int divisions = i == 0 || face.distance > 32 ? 1 : 3;
+        for (int row = 0; row < divisions; row++) {
+            float top = (float) row / divisions - .5f;
+            float bottom = (float) (row + 1) / divisions - .5f;
+            for (int col = 0; col < divisions; col++) {
+                float left = (float) col / divisions - .5f;
+                float rightEdge = (float) (col + 1) / divisions - .5f;
+                starVertex(b, m, left, top, x, z, r, i, time);
+                starVertex(b, m, left, bottom, x, z, r, i, time);
+                starVertex(b, m, rightEdge, bottom, x, z, r, i, time);
+                starVertex(b, m, rightEdge, top, x, z, r, i, time);
+            }
+        }
+    }
+
+    private static void starVertex(VertexConsumer b, PoseStack.Pose m, float x, float z, float u, float v, float r, int layer, float time) {
+        u += 2 * r * x;
+        v += 2 * r * z;
+        int brightness = 255;
+        if (layer != 0) {
+            float phase = Mth.TWO_PI * (7 * u + 5 * v);
+            float counter = Mth.TWO_PI * (4 * u - 9 * v);
+            if (layer == 1) {
+                brightness = Math.round(207 + 28 * Mth.sin(73 * time + phase) + 20 * Mth.sin(49 * time + counter));
+            } else {
+                float pulse = .5f + .5f * Mth.sin(38 * time + counter + Mth.sin(19 * time + phase));
+                brightness = Math.round(204 + 51 * pulse * pulse * pulse);
+            }
+        }
+        vertex(b, m, x, layer * .001f, z, u, v, brightness * 0x010101, 255);
     }
 
     private static void vertex(VertexConsumer b, PoseStack.Pose m, float x, float y, float z, float u, float v, int rgb, int alpha) {
