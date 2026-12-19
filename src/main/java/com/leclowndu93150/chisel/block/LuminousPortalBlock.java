@@ -28,20 +28,26 @@ public class LuminousPortalBlock extends BlockCarvable {
 
     public LuminousPortalBlock(Properties properties, VariationData variation) {
         super(settings(properties, variation.name()), variation, "luminous_portal");
-        transparent = variation.name().startsWith("transparent_");
-        variant = transparent ? variation.name().substring("transparent_".length()) : variation.name();
+        String name = variation.name();
+        transparent = isTransparent(name);
+        variant = name.startsWith("transparent_") ? name.substring("transparent_".length()) : name;
         registerDefaultState(defaultBlockState().setValue(FACING, Direction.NORTH));
     }
 
+    public static boolean isSky(String name) {
+        return name.equals("veil") || name.equals("cliffs") || name.equals("hercules");
+    }
+
+    private static boolean isTransparent(String name) {
+        return isSky(name) || name.startsWith("transparent_");
+    }
+
     private static Properties settings(Properties properties, String name) {
-        if (name.startsWith("transparent_")) {
+        if (isTransparent(name)) {
             properties.noCollission().noOcclusion().noParticlesOnBreak().isSuffocating((s, l, p) -> false)
                     .isViewBlocking((s, l, p) -> false).isValidSpawn((s, l, p, type) -> false);
         }
-        return properties.lightLevel(state -> switch (name) {
-            case "veil", "cliffs", "hercules" -> 5;
-            default -> 10;
-        });
+        return properties.lightLevel(state -> isSky(name) ? 5 : 10);
     }
 
     @Override
