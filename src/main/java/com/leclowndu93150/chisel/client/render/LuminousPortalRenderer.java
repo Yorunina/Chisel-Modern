@@ -76,7 +76,7 @@ public final class LuminousPortalRenderer {
         }
     }
 
-    private record Face(BlockPos pos, Direction dir, String variant, double distance, int reach) {}
+    private record Face(BlockPos pos, Direction dir, String variant, double distance, int reach, boolean transparent) {}
 
     @SubscribeEvent
     public static void render(RenderLevelStageEvent event) {
@@ -100,14 +100,14 @@ public final class LuminousPortalRenderer {
                 boolean sky = !block.variant.contains("_");
                 if (sky && camera.subtract(Vec3.atCenterOf(pos)).dot(Vec3.atLowerCornerOf(dir.getNormal())) <= .5) continue;
                 if (!event.getFrustum().isVisible(new AABB(pos).expandTowards(Vec3.atLowerCornerOf(dir.getNormal()).scale(sky ? .02 : 4)))) continue;
-                int reach = 0;
+                int reach = block.transparent ? 1 : 0;
                 for (int i = 1; i <= (sky ? 1 : 4); i++) {
                     var next = pos.relative(dir, i);
                     if (!level.hasChunkAt(next) || level.getBlockState(next).isSolidRender(level, next)) break;
                     reach++;
                 }
                 if (reach == 0) continue;
-                var face = new Face(pos, dir, block.variant, Math.sqrt(dist), reach);
+                var face = new Face(pos, dir, block.variant, Math.sqrt(dist), reach, block.transparent);
                 if (sky) windows.computeIfAbsent(block.variant, k -> new ArrayList<>()).add(face);
                 else emitters.add(face);
             }
@@ -143,7 +143,7 @@ public final class LuminousPortalRenderer {
         source.endBatch(glow);
         var baseLight = RenderType.eyes(Chisel.id("textures/portal_white.png"));
         for (var face : emitters) {
-            if (!face.variant.startsWith("strand_")) continue;
+            if (face.transparent || !face.variant.startsWith("strand_")) continue;
             float fade = Mth.clamp((96f - (float) face.distance) / 16f, 0, 1);
             transform(stack, camera, face);
             plane(source.getBuffer(baseLight), stack.last(), 0, brighten(0, .58f * fade), 255);
@@ -156,7 +156,7 @@ public final class LuminousPortalRenderer {
         stack.pushPose();
         stack.translate(face.pos.getX() + .5 - camera.x, face.pos.getY() + .5 - camera.y, face.pos.getZ() + .5 - camera.z);
         stack.mulPose(face.dir.getRotation());
-        stack.translate(0, .501, 0);
+        stack.translate(0, face.transparent ? -.499 : .501, 0);
     }
 
     private static RenderType[] skyLayers(String name) {
@@ -206,7 +206,8 @@ public final class LuminousPortalRenderer {
         int layers = detail == 2 ? 40 : detail == 1 ? 14 : 6;
         float extent = 2.7f + .3f * pulse;
         float density = (.14f + .14f * pulse) * fade;
-        plane(b, m, 0, brighten(rgb, .27f), (int) (195 * fade));
+        if (!face.transparent) plane(b, m, 0, brighten(rgb, .27f), (int) (195 * fade));
+        else density *= .45f;
         for (int i = 0; i < layers; i++) {
             float f = (i + .5f) / layers;
             if (extent * f >= face.reach - .002f) break;
@@ -242,7 +243,7 @@ public final class LuminousPortalRenderer {
             float w = .0035f + .006f * random.nextFloat();
             int alpha = (int) ((180 + 43 * pulse + 30 * breath) * fade);
             int core = brighten(rgb, .24f + .33f * random.nextFloat());
-            if (detail == 2) {
+            if (!face.transparent && detail == 2) {
                 thread(b,m,x,z,.048f,.30f+.06f*pulse,base,(int)((43+6*breath)*fade));
                 thread(b,m,x,z,.029f,.15f+.02f*pulse,base,(int)(108*fade));
             }

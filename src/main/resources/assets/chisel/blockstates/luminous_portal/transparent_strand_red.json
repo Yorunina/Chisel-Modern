@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "chisel:block/luminous_portal/transparent_strand_red"
+    },
+    "facing=east": {
+      "model": "chisel:block/luminous_portal/transparent_strand_red",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "chisel:block/luminous_portal/transparent_strand_red",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "chisel:block/luminous_portal/transparent_strand_red",
+      "y": 270
+    },
+    "facing=up": {
+      "model": "chisel:block/luminous_portal/transparent_strand_red",
+      "x": 270
+    },
+    "facing=down": {
+      "model": "chisel:block/luminous_portal/transparent_strand_red",
+      "x": 90
+    }
+  }
+}

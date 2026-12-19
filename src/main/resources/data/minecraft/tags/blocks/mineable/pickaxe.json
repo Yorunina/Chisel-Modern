@@ -1919,6 +1919,16 @@
     "chisel:luminous_portal/strand_violet",
     "chisel:luminous_portal/veil",
     "chisel:luminous_portal/cliffs",
-    "chisel:luminous_portal/hercules"
+    "chisel:luminous_portal/hercules",
+    "chisel:luminous_portal/transparent_fog_gold",
+    "chisel:luminous_portal/transparent_fog_white",
+    "chisel:luminous_portal/transparent_fog_red",
+    "chisel:luminous_portal/transparent_fog_blue",
+    "chisel:luminous_portal/transparent_fog_violet",
+    "chisel:luminous_portal/transparent_strand_gold",
+    "chisel:luminous_portal/transparent_strand_white",
+    "chisel:luminous_portal/transparent_strand_red",
+    "chisel:luminous_portal/transparent_strand_blue",
+    "chisel:luminous_portal/transparent_strand_violet"
   ]
 }

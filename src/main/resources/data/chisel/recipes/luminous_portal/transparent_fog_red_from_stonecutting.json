@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "tag": "chisel:carving/luminous_portal"
+  },
+  "result": "chisel:luminous_portal/transparent_fog_red"
+}

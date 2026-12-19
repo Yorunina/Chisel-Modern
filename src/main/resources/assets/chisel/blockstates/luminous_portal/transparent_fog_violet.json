@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "chisel:block/luminous_portal/transparent_fog_violet"
+    },
+    "facing=east": {
+      "model": "chisel:block/luminous_portal/transparent_fog_violet",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "chisel:block/luminous_portal/transparent_fog_violet",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "chisel:block/luminous_portal/transparent_fog_violet",
+      "y": 270
+    },
+    "facing=up": {
+      "model": "chisel:block/luminous_portal/transparent_fog_violet",
+      "x": 270
+    },
+    "facing=down": {
+      "model": "chisel:block/luminous_portal/transparent_fog_violet",
+      "x": 90
+    }
+  }
+}

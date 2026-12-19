@@ -1589,6 +1589,16 @@ public class ChiselBlocks {
                     .variation("veil", "Star Veil")
                     .variation("cliffs", "Cosmic Cliffs")
                     .variation("hercules", "Star Sea")
+                    .variation("transparent_fog_gold", "Transparent Gold Fog")
+                    .variation("transparent_fog_white", "Transparent White Fog")
+                    .variation("transparent_fog_red", "Transparent Crimson Fog")
+                    .variation("transparent_fog_blue", "Transparent Azure Fog")
+                    .variation("transparent_fog_violet", "Transparent Violet Fog")
+                    .variation("transparent_strand_gold", "Transparent Gold Strands")
+                    .variation("transparent_strand_white", "Transparent White Strands")
+                    .variation("transparent_strand_red", "Transparent Crimson Strands")
+                    .variation("transparent_strand_blue", "Transparent Azure Strands")
+                    .variation("transparent_strand_violet", "Transparent Violet Strands")
                     .build()
     );
 
