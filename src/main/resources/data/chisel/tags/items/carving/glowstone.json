@@ -33,6 +33,7 @@
     "chisel:glowstone/extra/tiles_medium_bismuth",
     "chisel:glowstone/extra/neon",
     "chisel:glowstone/extra/neon_panel",
+    "chisel:glowstone/opal",
     {
       "id": "minecraft:glowstone",
       "required": false

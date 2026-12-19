@@ -530,6 +530,7 @@ public class ChiselBlocks {
                     .variation("extra/tiles_medium_bismuth", "Tiles Medium Bismuth")
                     .variation("extra/neon", "Neon")
                     .variation("extra/neon_panel", "Neon Panel")
+                    .variation("opal", "Opal Diffuser", simpleBlock())
                     .build()
     );
 
