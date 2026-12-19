@@ -141,6 +141,15 @@ public final class LuminousPortalRenderer {
             stack.popPose();
         }
         source.endBatch(glow);
+        var baseLight = RenderType.eyes(Chisel.id("textures/portal_white.png"));
+        for (var face : emitters) {
+            if (!face.variant.startsWith("strand_")) continue;
+            float fade = Mth.clamp((96f - (float) face.distance) / 16f, 0, 1);
+            transform(stack, camera, face);
+            plane(source.getBuffer(baseLight), stack.last(), 0, brighten(0, .58f * fade), 255);
+            stack.popPose();
+        }
+        source.endBatch(baseLight);
     }
 
     private static void transform(PoseStack stack, Vec3 camera, Face face) {
@@ -219,7 +228,8 @@ public final class LuminousPortalRenderer {
 
     private static void strands(VertexConsumer b, PoseStack.Pose m, Face face, int rgb, float t, float fade, int detail) {
         float breath = Mth.sin(t);
-        plane(b,m,0,brighten(rgb,.35f),(int)((169 + 15 * breath) * fade));
+        int base = brighten(rgb, .91f + .025f * breath);
+
         var random = new Random(face.pos.asLong() ^ 5923L);
         int count = detail == 2 ? 96 : detail == 1 ? 40 : 16;
         for (int i = 0; i < count; i++) {
@@ -233,10 +243,10 @@ public final class LuminousPortalRenderer {
             int alpha = (int) ((180 + 43 * pulse + 30 * breath) * fade);
             int core = brighten(rgb, .24f + .33f * random.nextFloat());
             if (detail == 2) {
-                thread(b,m,x,z,.048f,.30f+.06f*pulse,rgb,(int)((43+6*breath)*fade));
-                thread(b,m,x,z,.029f,.15f+.02f*pulse,core,(int)(72*fade));
+                thread(b,m,x,z,.048f,.30f+.06f*pulse,base,(int)((43+6*breath)*fade));
+                thread(b,m,x,z,.029f,.15f+.02f*pulse,base,(int)(108*fade));
             }
-            if (detail > 0) thread(b,m,x,z,w*3.6f,length*.85f,rgb,alpha/7);
+            if (detail > 0) thread(b,m,x,z,w*3.6f,length*.85f,core,alpha/7);
             thread(b,m,x,z,w,length,core,alpha);
         }
     }
