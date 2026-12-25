@@ -85,7 +85,6 @@ public class Chisel {
         ChiselEntities.init();
 
         ModLoadingContext.get().registerConfig(ModConfig.Type.COMMON, ChiselConfig.SPEC);
-        ModLoadingContext.get().registerConfig(ModConfig.Type.CLIENT, ChiselConfig.CLIENT_SPEC);
     }
 
     private void commonSetup(final FMLCommonSetupEvent event) {

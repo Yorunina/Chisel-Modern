@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/orientable",
-  "textures": {
-    "side": "chisel:block/luminous_portal/side_violet",
-    "top": "chisel:block/luminous_portal/side_violet",
-    "front": "chisel:block/luminous_portal/fog_violet"
-  }
-}

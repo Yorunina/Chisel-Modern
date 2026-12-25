@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "chisel:item/luminous_portal/transparent_strand_blue"
-  }
-}

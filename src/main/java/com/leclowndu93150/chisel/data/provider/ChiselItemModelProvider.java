@@ -37,9 +37,6 @@ public class ChiselItemModelProvider implements DataProvider {
         List<CompletableFuture<?>> futures = new ArrayList<>();
 
         for (ChiselBlockType<?> blockType : ChiselBlocks.ALL_BLOCK_TYPES) {
-            if (blockType == ChiselBlocks.LUMINOUS_PORTAL) {
-                continue; // Hand-authored models and blockstates.
-            }
             for (var entry : blockType.getBlocks().entrySet()) {
                 String variantName = entry.getKey();
                 RegistryObject<?> registryObject = entry.getValue();

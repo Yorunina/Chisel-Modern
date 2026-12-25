@@ -6,7 +6,6 @@ import com.google.common.cache.LoadingCache;
 import com.leclowndu93150.chisel.ChiselConfig;
 import com.leclowndu93150.chisel.api.IChiselItem;
 import com.leclowndu93150.chisel.api.carving.IChiselMode;
-import com.leclowndu93150.chisel.block.LuminousPortalBlock;
 import com.leclowndu93150.chisel.carving.CarvingHelper;
 import com.leclowndu93150.chisel.carving.ChiselMode;
 import com.leclowndu93150.chisel.compat.ftbultimine.FTBUltimineHelper;
@@ -181,11 +180,7 @@ public class ChiselController {
                 level.levelEvent(player, LevelEvent.PARTICLES_DESTROY_BLOCK, pos, Block.getId(origState));
             }
 
-            BlockState targetState = targetBlock.defaultBlockState();
-            if (targetBlock instanceof LuminousPortalBlock && curState.getBlock() instanceof LuminousPortalBlock) {
-                targetState = targetState.setValue(LuminousPortalBlock.FACING, curState.getValue(LuminousPortalBlock.FACING));
-            }
-            level.setBlockAndUpdate(pos, targetState);
+            level.setBlockAndUpdate(pos, targetBlock.defaultBlockState());
         }
     }
 

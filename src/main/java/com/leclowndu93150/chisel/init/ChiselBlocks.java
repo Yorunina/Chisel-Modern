@@ -10,7 +10,6 @@ import com.leclowndu93150.chisel.block.BlockCarvableCarpet;
 import com.leclowndu93150.chisel.block.BlockCarvableGlass;
 import com.leclowndu93150.chisel.block.BlockCarvablePane;
 import com.leclowndu93150.chisel.block.BlockHolystone;
-import com.leclowndu93150.chisel.block.LuminousPortalBlock;
 import com.leclowndu93150.chisel.client.sound.ChiselSoundTypes;
 import com.leclowndu93150.chisel.data.ChiselModelTemplates;
 import com.leclowndu93150.chisel.data.VariantTemplates;
@@ -1569,37 +1568,6 @@ public class ChiselBlocks {
                     .tag(BlockTags.MINEABLE_WITH_PICKAXE)
                     .carvingGroup(BACKROOMS_CARVING)
                     .variation("lit", "Lit", ctm("lit"))
-                    .build()
-    );
-
-    public static final ChiselBlockType<LuminousPortalBlock> LUMINOUS_PORTAL = registerType(
-            new ChiselBlockType<LuminousPortalBlock>("luminous_portal", LuminousPortalBlock::new)
-                    .groupName("Luminous Portal")
-                    .properties(() -> Blocks.POLISHED_BLACKSTONE)
-                    .tag(BlockTags.MINEABLE_WITH_PICKAXE)
-                    .variation("fog_gold", "Gold Fog")
-                    .variation("fog_white", "White Fog")
-                    .variation("fog_red", "Crimson Fog")
-                    .variation("fog_blue", "Azure Fog")
-                    .variation("fog_violet", "Violet Fog")
-                    .variation("strand_gold", "Gold Strands")
-                    .variation("strand_white", "White Strands")
-                    .variation("strand_red", "Crimson Strands")
-                    .variation("strand_blue", "Azure Strands")
-                    .variation("strand_violet", "Violet Strands")
-                    .variation("veil", "Star Veil")
-                    .variation("cliffs", "Cosmic Cliffs")
-                    .variation("hercules", "Star Sea")
-                    .variation("transparent_fog_gold", "Transparent Gold Fog")
-                    .variation("transparent_fog_white", "Transparent White Fog")
-                    .variation("transparent_fog_red", "Transparent Crimson Fog")
-                    .variation("transparent_fog_blue", "Transparent Azure Fog")
-                    .variation("transparent_fog_violet", "Transparent Violet Fog")
-                    .variation("transparent_strand_gold", "Transparent Gold Strands")
-                    .variation("transparent_strand_white", "Transparent White Strands")
-                    .variation("transparent_strand_red", "Transparent Crimson Strands")
-                    .variation("transparent_strand_blue", "Transparent Azure Strands")
-                    .variation("transparent_strand_violet", "Transparent Violet Strands")
                     .build()
     );
 
